@@ -1,0 +1,23 @@
+[package]
+name = "wasi-webgpu-test"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wit-bindgen = "0.38"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+
+[package.metadata.component]
+package = "example:wasi-webgpu-test"
+
+[package.metadata.component.dependencies]
+"wasi:webgpu" = { path = "/tmp/wasi-gfx/webgpu" }
+"wasi:io" = "0.2.0"
+"wasi:cli" = "0.2.0"

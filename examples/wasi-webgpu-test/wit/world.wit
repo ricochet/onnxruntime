@@ -1,0 +1,5 @@
+package example:wasi-webgpu-test@0.1.0;
+
+world test-app {
+  import wasi:webgpu/webgpu@0.0.1;
+}
